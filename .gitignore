@@ -1,0 +1,19 @@
+# Segredos
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+db.sqlite3
+staticfiles/
+
+# Node
+node_modules/
+dist/
+
+# Sistema
+.DS_Store
